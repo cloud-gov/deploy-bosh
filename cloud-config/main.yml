@@ -79,7 +79,7 @@
   path: /disk_types/-
   value:
     name: logs_opensearch_os_old_data
-    disk_size: 12_000_000
+    disk_size: 13_000_000
     cloud_properties:
       type: st1
 - type: replace
